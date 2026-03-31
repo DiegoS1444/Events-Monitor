@@ -1,3 +1,3 @@
-# Events Monitor
+# System Event Monitor
 
 System event monitoring tool for Windows.
